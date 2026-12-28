@@ -10,7 +10,6 @@ Estudante de **Ciência da Computação** focado em desenvolvimento Web, noçõe
 - 🛠️ **Experiência:** Desenvolvimento de soluções sob demanda como freelancer, com facilidade para atuar em equipe utilizando metodologias ágeis (**Scrum**) em Projetos Acadêmicos.
 - 🧠 **Mentalidade:** Aprendizado contínuo — encaro tecnologias desconhecidas como oportunidade de evolução técnica.
 - 🌍 **Idiomas:** Português (Nativo) | Inglês (Básico — em evolução constante com foco em leitura técnica e comunicação).
-- 🎥 **Além do código:** Compartilho minha rotina e *lifestyle* nas redes sociais.
 
 ---
 
@@ -41,5 +40,4 @@ Estudante de **Ciência da Computação** focado em desenvolvimento Web, noçõe
 Estou aberto a conexões, trocas de experiência e oportunidades de estágio:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ian-leonardo-pcdcodee/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/[SEU-INSTAGRAM]/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[SEU-EMAIL]@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ianvdk7@gmail.com)
